@@ -96,7 +96,3 @@ Sepet işlemleri şifreli kayıt ve tek süreç kilidiyle izlenir. Dolu kullanı
 5. Windows dışı gizli veri deposu ve kilit desteği eklemek.
 
 [Katkı rehberi](CONTRIBUTING.md) · [Gizli veri bildirimi](SECURITY.md) · [MIT lisansı](LICENSE) · [Kaynaklar ve üçüncü taraf lisansları](THIRD_PARTY_NOTICES.md)
-
-MIT seçimi bu projenin özgün katkıları içindir; bütün kodun kökeninin satır satır doğrulandığı anlamına gelmez. Önceki araştırmada yararlanılan Food402 MIT, `trendyol-yemek-mcp` ise ISC beyan ediyor. Bu pakette orijinal TypeScript dosyalarının bulunmaması, Python'a uyarlama yapılmadığını kanıtlamaz. Üçüncü taraflardan alınan veya uyarlanan kod kendi telif/lisans bildirimlerini korumalıdır; bütün kaynakları MIT diye yeniden etiketlemiyoruz.
-
-GitHub Actions yapılandırması [checkout](https://github.com/actions/checkout) ve [setup-python](https://github.com/actions/setup-python) belgelerindeki kullanımı izler. CI dosyası hazırdır; yerel test başarısı GitHub üzerinde çalıştırılmış CI anlamına gelmez.
