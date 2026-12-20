@@ -1,0 +1,15 @@
+private/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.dpapi
+*.log
+*.har
+*.pcap
+*.pcapng
+*.apk
+*.zip
+outputs/
+dist/
+.venv/
